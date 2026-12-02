@@ -126,8 +126,8 @@ export const contenidoExtra = {
     25: { titulo: 'Violencia simbólica, política y gineco-obstétrica', rutaVideo: 'assets/videos/camino1/4simbolicapoliticagineco.mp4',
          imagenRA: 'assets/imagenes/ra/camino1/4simbolicapoliticagineco.png'
      },
-    31: { titulo: 'Ruta de protección y denuncia', rutaVideo: 'assets/videos/camino1/5LGBTQ+.mp4',
-        imagenRA: 'assets/imagenes/ra/camino1/5LGBTQ+.png'
+    31: { titulo: 'Ruta de protección y denuncia', rutaVideo: 'assets/videos/camino1/5lgbtq.mp4',
+        imagenRA: 'assets/imagenes/ra/camino1/5lgbtq.png'
         
      },
     37: { titulo: 'Alianza por la igualdad: Fundación CACMU e ITCA', rutaVideo: 'assets/videos/camino1/6cacmuitca.mp4',
