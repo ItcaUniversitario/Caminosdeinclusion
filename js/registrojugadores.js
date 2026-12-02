@@ -88,7 +88,7 @@ function obtenerHTMLJugador(i) {
             </div>
             <div class="form-grupo">
                 <select id="sexo-${i}" class="input-form">
-                    <option value="" disabled selected>Género (Opcional)</option>
+                    <option value="" disabled selected>Sexo (Opcional)</option>
                     <option value="Femenino">Femenino</option>
                     <option value="Masculino">Masculino</option>
                 </select>
